@@ -1,0 +1,11 @@
+__pycache__/
+.DS_Store
+.env
+.guardrails/
+.history/
+.idea/
+.venv/
+.vscode/
+*.iml
+*.pyc
+litellm/
